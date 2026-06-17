@@ -1,0 +1,8 @@
+id: wqts
+name: test systeam
+version: 1.0.0
+author: '8'
+icon: app.png
+desc: 工具借还
+files:
+  - main.py
